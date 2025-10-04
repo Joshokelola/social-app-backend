@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/cmd/migrate/migrations/000012_add_expiry_to_invitations.down.sql" value="0764e3e3-9e67-4de1-a9b8-5b674e62ca42" />
+    <file url="file://$PROJECT_DIR$/cmd/migrate/migrations/000012_add_expiry_to_invitations.up.sql" value="0764e3e3-9e67-4de1-a9b8-5b674e62ca42" />
+    <file url="file://$PROJECT_DIR$/internal/store/comments.go" value="0764e3e3-9e67-4de1-a9b8-5b674e62ca42" />
+    <file url="file://$PROJECT_DIR$/internal/store/users.go" value="0764e3e3-9e67-4de1-a9b8-5b674e62ca42" />
+    <file url="file://$PROJECT_DIR$/scripts/db_init.sql" value="0764e3e3-9e67-4de1-a9b8-5b674e62ca42" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/0764e3e3-9e67-4de1-a9b8-5b674e62ca42/console.sql" value="0764e3e3-9e67-4de1-a9b8-5b674e62ca42" />
+  </component>
+</project>
